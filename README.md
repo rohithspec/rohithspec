@@ -7,7 +7,7 @@ I am an aspiring Data Analyst and Information Technology undergraduate specializ
 
 ### 🚀 About Me
 - 🔭 I’m currently working as an **AI/ML Intern at KALNET** (an IIT Hyderabad startup), analyzing structured datasets and evaluating ML models for deployment[cite: 1].
-- 🎓 Pursuing a Bachelor of Technology in Information Technology (AI & ML Specialization) at St. Martin's Engineering College[cite: 1].
+- 🎓 Graduated my Bachelor of Technology in Information Technology (AI & ML Specialization) at St. Martin's Engineering College[cite: 1].
 - 🌱 Currently expanding my technical toolkit with ongoing **Generative AI Training** at Innomatics Research Labs[cite: 1].
 - 💡 Passionate about automating manual review processes and translating complex model results into clear, actionable business summaries[cite: 1].
 
